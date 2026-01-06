@@ -26,7 +26,9 @@ class VonageConnectionError(Exception):
     """Raised when the API cannot be reached."""
 
 
-async def async_get_account_info(hass, api_key: str, api_secret: str) -> VonageAccountInfo:
+async def async_get_account_info(
+    hass, api_key: str, api_secret: str
+) -> VonageAccountInfo:
     """Fetch account info (balance) to validate credentials."""
     session = async_get_clientsession(hass)
     url = "https://rest.nexmo.com/account/get-balance"

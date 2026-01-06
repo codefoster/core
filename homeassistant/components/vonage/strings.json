@@ -1,21 +1,21 @@
 {
   "config": {
-    "step": {
-      "user": {
-        "title": "Set up Vonage",
-        "description": "Enter your Vonage API credentials.",
-        "data": {
-          "api_key": "API key",
-          "api_secret": "API secret"
-        }
-      }
-    },
     "abort": {
       "already_configured": "Vonage is already configured."
     },
     "error": {
       "cannot_connect": "Failed to connect.",
       "invalid_auth": "Invalid authentication."
+    },
+    "step": {
+      "user": {
+        "data": {
+          "api_key": "API key",
+          "api_secret": "API secret"
+        },
+        "description": "Enter your Vonage API credentials.",
+        "title": "Set up Vonage"
+      }
     }
   }
 }
