@@ -1,0 +1,11 @@
+rules:
+  # Bronze (mandatory)
+  config-flow:
+    status: exempt
+    comment: Integration does not implement a config flow yet.
+  entity-unique-id:
+    status: exempt
+    comment: Integration does not create entities.
+  action-setup:
+    status: exempt
+    comment: Integration does not register custom actions.

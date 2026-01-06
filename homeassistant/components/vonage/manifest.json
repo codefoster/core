@@ -1,0 +1,10 @@
+{
+  "domain": "vonage",
+  "name": "Vonage",
+  "codeowners": ["@codefoster"],
+  "documentation": "https://www.home-assistant.io/integrations/vonage",
+  "integration_type": "service",
+  "iot_class": "cloud_push",
+  "quality_scale": "bronze",
+  "requirements": []
+}
