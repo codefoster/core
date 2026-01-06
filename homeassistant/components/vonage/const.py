@@ -6,4 +6,6 @@ import logging
 
 DOMAIN = "vonage"
 
+CONF_API_SECRET = "api_secret"
+
 LOGGER = logging.getLogger(__name__)

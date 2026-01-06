@@ -1,11 +1,51 @@
 rules:
   # Bronze (mandatory)
-  config-flow:
+  appropriate-polling:
     status: exempt
-    comment: Integration does not implement a config flow yet.
+    comment: Integration does not poll.
+  brands:
+    status: exempt
+    comment: Integration does not provide brands assets yet.
+  common-modules:
+    status: exempt
+    comment: Integration is a minimal skeleton.
+  config-flow-test-coverage:
+    status: exempt
+    comment: Integration does not have tests yet.
+  config-flow: done
+  dependency-transparency:
+    status: exempt
+    comment: Integration has no external dependencies yet.
+  docs-actions:
+    status: exempt
+    comment: Documentation will be added when functionality exists.
+  docs-high-level-description:
+    status: exempt
+    comment: Documentation will be added when functionality exists.
+  docs-installation-instructions:
+    status: exempt
+    comment: Documentation will be added when functionality exists.
+  docs-removal-instructions:
+    status: exempt
+    comment: Documentation will be added when functionality exists.
+  entity-event-setup:
+    status: exempt
+    comment: Integration does not create entities.
   entity-unique-id:
     status: exempt
     comment: Integration does not create entities.
+  has-entity-name:
+    status: exempt
+    comment: Integration does not create entities.
+  runtime-data:
+    status: exempt
+    comment: Integration does not store runtime data yet.
+  test-before-configure: done
+  test-before-setup:
+    status: exempt
+    comment: Integration has no external I/O during setup yet.
+  unique-config-entry: done
+
   action-setup:
     status: exempt
     comment: Integration does not register custom actions.

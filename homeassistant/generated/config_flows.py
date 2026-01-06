@@ -750,6 +750,7 @@ FLOWS = {
         "volumio",
         "volvo",
         "volvooncall",
+        "vonage",
         "wake_on_lan",
         "wallbox",
         "waqi",
